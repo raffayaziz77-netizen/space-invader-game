@@ -1,0 +1,10 @@
+C:\Users\Dell\source\repos\space invader\space invader\bin\Debug\space invader.exe.config
+C:\Users\Dell\source\repos\space invader\space invader\bin\Debug\space invader.exe
+C:\Users\Dell\source\repos\space invader\space invader\bin\Debug\space invader.pdb
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space_invader.Form1.resources
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space_invader.Properties.Resources.resources
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.csproj.GenerateResource.cache
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.exe
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.pdb
