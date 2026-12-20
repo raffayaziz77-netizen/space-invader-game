@@ -89,5 +89,15 @@ namespace space_invader.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Starry_background____Layer_02___Stars {
+            get {
+                object obj = ResourceManager.GetObject("Starry_background____Layer_02___Stars", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

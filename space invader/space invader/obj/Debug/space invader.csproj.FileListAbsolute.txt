@@ -8,3 +8,6 @@ C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.c
 C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.csproj.CoreCompileInputs.cache
 C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.exe
 C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.pdb
+C:\Users\Dell\source\repos\space invader\space invader\bin\Debug\EZInput.dll
+C:\Users\Dell\source\repos\space invader\space invader\bin\Debug\EZInput.xml
+C:\Users\Dell\source\repos\space invader\space invader\obj\Debug\space invader.csproj.CopyComplete
